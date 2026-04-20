@@ -1,0 +1,30 @@
+.masthead {
+  height: 30vh;
+  min-height: 500px;
+  background-color: rgb(255, 196, 0);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.header-h1{
+    color: rgb(44, 44, 44);
+    font-size: 50px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+.error-top-messages{
+    position: absolute;
+    width: 50%;
+    top: 60px;
+    background-color: rgba(239, 157, 157, 0.663);
+    backdrop-filter: blur(5px);
+}
+
+.top-messages{
+    position: absolute;
+    width: 50%;
+    top: 60px;
+    background-color: rgba(201, 239, 157, 0.663);
+    backdrop-filter: blur(5px);
+}
